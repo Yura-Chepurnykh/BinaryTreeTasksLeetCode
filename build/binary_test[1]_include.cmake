@@ -1,0 +1,5 @@
+if(EXISTS "/home/yura/BinaryTreeTasksLeetCode/build/binary_test[1]_tests.cmake")
+  include("/home/yura/BinaryTreeTasksLeetCode/build/binary_test[1]_tests.cmake")
+else()
+  add_test(binary_test_NOT_BUILT binary_test_NOT_BUILT)
+endif()

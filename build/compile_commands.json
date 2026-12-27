@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/yura/BinaryTreeTasksLeetCode/build",
+  "command": "/usr/bin/c++  -I/home/yura/BinaryTreeTasksLeetCode/binary_tree -I/home/yura/BinaryTreeTasksLeetCode/PRIVATE -I/home/yura/BinaryTreeTasksLeetCode/share -I/home/yura/BinaryTreeTasksLeetCode/include -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest/include -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest -std=gnu++23 -o CMakeFiles/binary_test.dir/test.cpp.o -c /home/yura/BinaryTreeTasksLeetCode/test.cpp",
+  "file": "/home/yura/BinaryTreeTasksLeetCode/test.cpp",
+  "output": "CMakeFiles/binary_test.dir/test.cpp.o"
+},
+{
+  "directory": "/home/yura/BinaryTreeTasksLeetCode/build/third_party/googletest/googlemock",
+  "command": "/usr/bin/c++  -I/home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googlemock/include -I/home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googlemock -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest/include -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest -std=c++23 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googlemock/src/gmock-all.cc",
+  "file": "/home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googlemock/src/gmock-all.cc",
+  "output": "third_party/googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/home/yura/BinaryTreeTasksLeetCode/build/third_party/googletest/googlemock",
+  "command": "/usr/bin/c++  -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googlemock/include -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googlemock -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest/include -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest -std=c++23 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googlemock/src/gmock_main.cc",
+  "file": "/home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googlemock/src/gmock_main.cc",
+  "output": "third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/home/yura/BinaryTreeTasksLeetCode/build/third_party/googletest/googletest",
+  "command": "/usr/bin/c++  -I/home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest/include -I/home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest -std=c++23 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest/src/gtest-all.cc",
+  "file": "/home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest/src/gtest-all.cc",
+  "output": "third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/home/yura/BinaryTreeTasksLeetCode/build/third_party/googletest/googletest",
+  "command": "/usr/bin/c++  -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest/include -isystem /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest -std=c++23 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest/src/gtest_main.cc",
+  "file": "/home/yura/BinaryTreeTasksLeetCode/third_party/googletest/googletest/src/gtest_main.cc",
+  "output": "third_party/googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]
